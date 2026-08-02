@@ -1,0 +1,21 @@
+Step-1: Comment Remover + Tokenizer Output :
+id1 = 10 , id2 = 15 , id3 = id2 + id1
+
+Step-2: Left Recursion Removal + Predictive Parser Output :
+
+( Accepted )
+
+step-3: Intermediate Code + Assembly Code Output: 
+
+Three Address Code:
+c = 10
+b = 15
+t1 = b + c
+a = t1
+
+Assembly Code:
+MOV #10, c;
+MOV #15, b;
+MOV b, R0;
+ADD c, R0;
+MOV R0, a;
